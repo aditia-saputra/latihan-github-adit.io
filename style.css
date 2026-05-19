@@ -1,0 +1,13 @@
+.main {
+    width: 80%;
+    background-color: rgb(127, 219, 247);
+    box-shadow: 5px 5px 5px;
+    margin: 30px auto;
+    padding: 10px;
+    border-radius: 5px 5px;
+}
+
+.main h3 {
+    text-align: center;
+
+}
